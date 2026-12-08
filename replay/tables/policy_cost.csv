@@ -1,0 +1,13 @@
+T_CE,policy,dimms_replaced,page_limit,node_hours_5,node_hours_50,node_hours_500
+10,Baseline,161.1,,421,1057,7419
+10,Baseline + predictor,82.6,,265,906,7314
+10,Baseline + page offlining,54.1,13.7,191,724,6056
+10,Ours -- platform-agnostic,25.1,11.5,281,605,3842
+10,Ours,25.1,11.5,193,518,3771
+10,Ours + predictor,11.0,3.8,163,493,3794
+100,Baseline,42.9,,203,960,8521
+100,Baseline + predictor,14.2,,146,904,8481
+100,Baseline + page offlining,28.1,13.7,147,728,6536
+100,Ours -- platform-agnostic,16.6,11.5,264,591,3854
+100,Ours,16.6,11.5,176,504,3783
+100,Ours + predictor,5.7,3.8,153,485,3812
